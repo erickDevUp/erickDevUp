@@ -12,17 +12,15 @@
 <h2> 🚀 About Me</h2> 
 
 
- ⚒️ I'm 22 years old<br>
+ ⚒️ I'm 23 years old<br>
  
 ⚡️ Crypto enthusiastic<br>
-
-🌟 Mobile Developer React-Native<br>
 
 💻Frontend Developer ReactJs / NextJs<br>
 
 🌱 I started programming at 17 as a hobby<br>
 
-😄 I build in public my projects on twitter currently <a href="https://maptodev.vercel.app" target="_blank">mapToDev</a><br>
+😄 I build in public my projects on twitter currently <a href="https://blogifyshop.com/es/crypto" target="_blank">blogifyshop</a><br>
 
 
 
