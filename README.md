@@ -12,19 +12,18 @@
 <h2> 🚀 About Me</h2> 
 
 
- ⚒️ I'm 23 years old<br>
+ ⚒️ I'm 24 years old<br>
  
 ⚡️ Crypto enthusiastic<br>
 
-💻Frontend Developer ReactJs / NextJs<br>
+💻 Softwaere / Product Engieneer<br>
 
 🌱 I started programming at 17 as a hobby<br>
 
-😄 I build in public my projects on twitter currently <a href="https://blogifyshop.com/es/crypto" target="_blank">blogifyshop</a><br>
+😄 I build in public my projects on twitter currently <a href="https://openlore.pages.dev/" target="_blank">OpenLore</a><br>
 
 
 
-[![portfolio](https://img.shields.io/badge/my_portfolio-0A66C2?style=for-the-badge&logo=ko-fi&logoColor=white)](https://erickdevup.netlify.app/)
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erickdevup)
 [![twitter](https://img.shields.io/badge/twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/erickdevup)
 
