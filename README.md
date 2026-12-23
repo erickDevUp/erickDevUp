@@ -5,7 +5,7 @@
   </h1>
 <p align="center">
 	<a href="https://github.com/erickdevup">
-		<img src="https://readme-typing-svg.herokuapp.com/?lines=Frontend+Developer;ReactJs%20|%20NextJs;Mobile+Developer;React-Native&center=true&width=380&height=45">
+		<img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineer;Product+Engineer;Engineer&center=true&width=380&height=45">
 	</a>
 </p>
 <div align="center">
@@ -16,7 +16,7 @@
  
 ⚡️ Crypto enthusiastic<br>
 
-💻 Softwaere / Product Engieneer<br>
+💻 Software / Product Engineer<br>
 
 🌱 I started programming at 17 as a hobby<br>
 
